@@ -1,7 +1,9 @@
 # Trabalho-de-faculdade
 Sistema de estoque em C 
 
--Como executar-
+-Como executar- e alterar o código aperfeiçoar de sua preferencia-
+
+**Caso queria só executar o projeto faça download do arquivo no github e abra o arquivo executavel :D**
 
 1-Primeiro faça o download do programa Dev C++
 
