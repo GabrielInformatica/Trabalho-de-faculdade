@@ -11,6 +11,8 @@ Sistema de estoque em C
 
 3-Abra pelo programa e compile e aperte f11
 
+Todos dados são salvos em memória 
+
 <img width="611" height="541" alt="image" src="https://github.com/user-attachments/assets/7f9d343b-6a60-4f74-afdf-445b184eb1a2" />
 
 IMAGEM DO INICIO DO SISTEMA
